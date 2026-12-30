@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.independent.co.uk/sport/football/man-city-guilty-verdict-appeal-premier-league-full-decision-b3097547.html")
+	params.Set("query", "https://www.independent.co.uk/news/world/europe/germany-leverkusen-explosion-apartment-flats-b3109029.html")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/independent/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

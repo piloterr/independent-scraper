@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.independent.co.uk/sport/football/man-city-guilty-verdict-appeal-premier-league-full-decision-b3097547.html");
+    "query=" + Uri.EscapeDataString("https://www.independent.co.uk/news/world/europe/germany-leverkusen-explosion-apartment-flats-b3109029.html");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/independent/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

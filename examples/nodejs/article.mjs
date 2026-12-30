@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.independent.co.uk/sport/football/man-city-guilty-verdict-appeal-premier-league-full-decision-b3097547.html",
+  "query": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-explosion-apartment-flats-b3109029.html",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/independent/article?${params}`, {
